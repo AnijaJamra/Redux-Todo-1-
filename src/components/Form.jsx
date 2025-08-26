@@ -22,11 +22,16 @@ setDescription("")
 
 }
 
-useEffect(() => {
-  setTitle(edit.todo.title)
-  setDescription(edit.todo.description)
+// useEffect(() => {
+//   setTitle(edit.todo.title)
+//   setDescription(edit.todo.description)
 
-},[edit])
+// },[edit])
+
+useEffect(() => {
+  setTitle(edit?.todo?.title || "")
+  setDescription(edit?.todo?.description || "")
+}, [edit])
 
   return (
     <div className="p-5">
