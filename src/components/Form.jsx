@@ -49,7 +49,7 @@ useEffect(() => {
           className="border w-full my-2 p-2 rounded-md outline-none"
           placeholder="Enter Description"
         ></textarea>
-        <button className="bg-teal-500 w-full py-2 rounded-md text-white font-bold hover:bg-teal-600 duration-200">
+        <button className="bg-[#C890A7] w-full py-2 rounded-md text-white font-bold hover:bg-[#D8C4B6] duration-200">
           Save
         </button>
       </form>
